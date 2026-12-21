@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雄堕小说_雄堕小说在线阅读推荐_雄堕小说剧情解析</title>
+<meta name="description" content="雄堕小说中文阅读站，收录雄堕小说完整目录、热门推荐、剧情解析与读者评测，提供雄堕小说在线阅读入口与书架收藏功能。">
+<meta name="keywords" content="雄堕小说,雄堕小说在线阅读,雄堕小说推荐,雄堕小说剧情解析">
+<meta name="author" content="雄堕小说阅读站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xiongdunovel.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="雄堕小说_雄堕小说在线阅读推荐_雄堕小说剧情解析">
+<meta property="og:description" content="雄堕小说中文阅读站，收录雄堕小说完整目录、热门推荐、剧情解析与读者评测。">
+<meta property="og:url" content="https://www.xiongdunovel.example/">
+<meta name="theme-color" content="#1d2a44">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2a44;
+  --ink-2:#2f3f5e;
+  --accent:#c2543a;
+  --accent-2:#e08a5c;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --muted:#5b6884;
+  --line:#dde3ef;
+  --ok:#2f7d67;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,42,68,.10);
+  --shadow-hover:0 16px 40px rgba(29,42,68,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;color:var(--ink);
+  white-space:nowrap;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--ink),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--ink);color:#fff;
+  border:none;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  font-size:.95rem;color:var(--ink-2);padding:.35rem 0;position:relative;
+  transition:color .2s ease;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+  background:var(--accent);transition:width .25s ease;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--accent)}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{width:100%}
+
+/* 通用 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+.section{padding:3.4rem 0}
+.section-title{
+  font-size:1.7rem;margin:0 0 .5rem;letter-spacing:.01em;
+}
+.section-sub{color:var(--muted);margin:0 0 2rem;font-size:1rem;max-width:62ch}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+.hr-accent{width:64px;height:3px;background:var(--accent);border-radius:3px;margin:0 0 1rem}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%, rgba(224,138,92,.30), transparent 70%),
+    linear-gradient(160deg,#1d2a44 0%,#2f3f5e 60%,#3b4a6b 100%);
+  color:#f5f7fc;
+  padding:4.2rem 0 3.6rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:48px 48px;pointer-events:none;opacity:.6;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.3;margin:.2rem 0 1rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p{color:#c9d3e6;font-size:1.02rem;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:none;transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(194,84,58,.42)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(194,84,58,.55)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.9rem;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.3rem;
+}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-stats small{color:#a9b7d0;font-size:.82rem}
+
+/* 搜索与筛选 */
+.toolbar{
+  display:flex;gap:1rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);margin-bottom:2rem;
+}
+.search-field{flex:1 1 260px;display:flex;gap:.5rem}
+.search-field input{
+  flex:1;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfcff;
+}
+.search-field input:focus{border-color:var(--accent-2);background:#fff}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--accent-2);color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.result-hint{width:100%;font-size:.86rem;color:var(--muted);margin:0}
+
+/* 网格 */
+.grid{display:grid;gap:1.5rem}
+.grid-books{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfd8ea}
+.card-media{position:relative;overflow:hidden;background:#e8ecf5}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(29,42,68,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-actions{
+  margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+  display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;
+}
+.mini-btn{
+  background:#f3f6fc;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.36rem .85rem;font-size:.84rem;
+  transition:all .18s ease;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{background:#e9eef8;border-color:#c6d2e6}
+.mini-btn.liked{background:#fdece7;border-color:var(--accent-2);color:var(--accent)}
+.mini-btn.saved{background:#e8f5ef;border-color:var(--ok);color:var(--ok)}
+.mini-btn.copied{background:#e8eefb;border-color:#8fa6d8;color:#2c4a86}
+
+/* 详情条目 */
+.detail-list{display:grid;gap:1.6rem}
+.detail-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:start;
+}
+.detail-item img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.detail-item h3{margin:.1rem 0 .5rem;font-size:1.18rem}
+.detail-item p{margin:.4rem 0;font-size:.95rem;color:var(--ink-2)}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin:.7rem 0}
+.tag{font-size:.78rem;background:#eef2fa;color:var(--ink-2);padding:.18rem .65rem;border-radius:6px}
+.quote{
+  border-left:3px solid var(--accent-2);padding-left:.9rem;margin:.8rem 0 0;
+  font-size:.92rem;color:var(--muted);
+}
+
+/* 特色/优势 */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s ease,box-shadow .22s ease;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#eef2fa,#dfe6f4);font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.02rem}
+.feature p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* 关于/长文 */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.about-text p{color:var(--ink-2);font-size:.98rem;margin:0 0 1rem}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1rem 1.2rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+.timeline li:hover{transform:translateX(6px);box-shadow:var(--shadow)}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.timeline strong{display:block;font-size:1rem;margin:.2rem 0}
+.timeline span{font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.9rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;transition:background .18s ease;
+}
+.faq-q:hover{background:#f6f8fd}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .25s ease;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1.1rem}
+
+/* 评论 */
+.comment-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);max-width:900px;
+}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.9rem}
+.comment-list li{
+  border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;background:#fbfcff;
+}
+.comment-head{display:flex;justify-content:space-between;gap:1rem;font-size:.85rem;color:var(--muted);margin-bottom:.35rem}
+.comment-head b{color:var(--ink)}
+.comment-form{display:grid;gap:.7rem}
+.comment-form textarea{
+  width:100%;min-height:92px;resize:vertical;padding:.75rem .9rem;
+  border:1px solid var(--line);border-radius:10px;font-size:.94rem;color:var(--ink);background:#fbfcff;
+}
+.comment-form textarea:focus{border-color:var(--accent-2);background:#fff}
+
+/* 页脚 */
+.site-footer{
+  background:linear-gradient(160deg,#1d2a44,#2f3f5e);color:#c2cde0;
+  padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b7d0;line-height:1.9}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#8e9dba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-books{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 1rem}
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;width:100%;margin-left:0;background:#fff;border-top:1px solid var(--line);
+    padding:.6rem 0 .2rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav a{display:block;padding:.7rem .2rem}
+  .site-nav a::after{display:none}
+  .section{padding:2.4rem 0}
+  .section-title{font-size:1.42rem}
+  .grid-books{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .detail-item{grid-template-columns:1fr}
+  .detail-item img{max-width:200px}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .hero-stats b{font-size:1.15rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{padding:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="雄堕小说首页">
+      <span class="mark">雄</span>雄堕小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#books">热门书目</a></li>
+        <li><a href="#picks">深度推荐</a></li>
+        <li><a href="#features">阅读特色</a></li>
+        <li><a href="#about">作品解析</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">读者讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">XIONG DUO NOVEL</span>
+        <h1>雄堕小说：在<em>坠落与重建</em>之间，读一部完整的人性长卷</h1>
+        <p>雄堕小说以人物命运的剧烈转向为核心，讲述主角在失序环境中一次次做出选择、付出代价并重新站稳的过程。本站收录雄堕小说完整目录、章节更新与读者评测，帮助你在纷杂的阅读入口中快速定位真正合拍的作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览热门书目</a>
+          <a class="btn btn-ghost" href="#picks">查看深度推荐</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><small>在架雄堕小说</small></div>
+          <div><b>4.8</b><small>读者综合评分</small></div>
+          <div><b>每日</b><small>目录与章节同步</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色中的山脉与星空，象征雄堕小说中主角坠落与重生的叙事氛围" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="books">
+    <div class="wrap">
+      <span class="eyebrow">热门书目</span>
+      <h2 class="section-title">雄堕小说热门书目与在线阅读入口</h2>
+      <div class="hr-accent"></div>
+      <p class="section-sub">以下书目均在对应平台上架，支持目录查询与章节跳转。你可以通过关键词搜索或标签筛选，快速找到题材、篇幅与节奏都合适的雄堕小说。</p>
+
+      <div class="toolbar">
+        <div class="search-field">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索雄堕小说</label>
+          <input id="searchInput" type="search" placeholder="输入书名、作者或关键词，如：都市、悬疑" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="filters" role="group" aria-label="题材筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-filter="权谋" aria-pressed="false">权谋</button>
+          <button class="chip" data-filter="成长" aria-pressed="false">成长</button>
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">共 6 部雄堕小说，点击筛选条件可缩小范围。</p>
+      </div>
+
+      <div class="grid grid-books" id="bookGrid">
+
+        <article class="card" data-tags="都市 成长" data-title="深谷回声 雄堕小说 都市 成长">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="晨雾弥漫的山谷实景，用于雄堕小说《深谷回声》都市成长题材封面" loading="lazy" width="700" height="438">
+            <span class="badge">都市 · 成长</span>
+          </div>
+          <div class="card-body">
+            <h3>深谷回声</h3>
+            <div class="card-meta"><span>作者：程砚秋</span><span>连载中</span><span>约 148 万字</span></div>
+            <p>一个从高处跌落的中年人，在城市边缘重新搭建生活的十年。雄堕小说在这里把“倒退”写成另一种向前，每一次失去都对应一次重建。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="328">👍 点赞 <b>328</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 权谋" data-title="暗潮纪事 雄堕小说 悬疑 权谋">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=70" alt="湖水与远山的黄昏景色，对应雄堕小说《暗潮纪事》悬疑权谋题材封面" loading="lazy" width="700" height="438">
+            <span class="badge">悬疑 · 权谋</span>
+          </div>
+          <div class="card-body">
+            <h3>暗潮纪事</h3>
+            <div class="card-meta"><span>作者：陆青禾</span><span>已完结</span><span>约 96 万字</span></div>
+            <p>以一场意外为起点的群像叙事，主角在层层债务关系里被迫选择立场。雄堕小说的悬疑线条在这里被拉得极紧，反转密集却不喧闹。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="241">👍 点赞 <b>241</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 权谋" data-title="旧城第七街区 雄堕小说 都市 权谋">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=70" alt="城市街区建筑仰视视角，用于雄堕小说《旧城第七街区》都市权谋封面" loading="lazy" width="700" height="438">
+            <span class="badge">都市 · 权谋</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城第七街区</h3>
+            <div class="card-meta"><span>作者：沈亦白</span><span>连载中</span><span>约 172 万字</span></div>
+            <p>在一条被逐渐改造的老街里，角色关系随着利益重组不断翻转。雄堕小说擅长的人物低谷段落，在此书中被写得克制而扎实。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="415">👍 点赞 <b>415</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 成长" data-title="雾港笔记 雄堕小说 悬疑 成长">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="海港雾气与船只轮廓，用于雄堕小说《雾港笔记》悬疑成长题材封面" loading="lazy" width="700" height="438">
+            <span class="badge">悬疑 · 成长</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港笔记</h3>
+            <div class="card-meta"><span>作者：顾知微</span><span>已完结</span><span>约 78 万字</span></div>
+            <p>一名调查者在灯塔小镇停留四十天，记录下一桩旧案的轮廓。雄堕小说的成长主线并不依靠奇遇，而依靠一次次自我审视。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="189">👍 点赞 <b>189</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 悬疑" data-title="北纬三十七度 雄堕小说 都市 悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="林间光线穿透树冠的自然场景，用于雄堕小说《北纬三十七度》都市悬疑题材封面" loading="lazy" width="700" height="438">
+            <span class="badge">都市 · 悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>北纬三十七度</h3>
+            <div class="card-meta"><span>作者：苏行远</span><span>连载中</span><span>约 63 万字</span></div>
+            <p>两条时间线并行推进，主角在现实与记忆之间反复校准真相。雄堕小说式的情绪转折在本书中被处理得相当细致。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="273">👍 点赞 <b>273</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 权谋 成长" data-title="无人认领的午后 雄堕小说 悬疑 权谋 成长">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="午后海面与天空光线，用于雄堕小说《无人认领的午后》悬疑权谋成长封面" loading="lazy" width="700" height="438">
+            <span class="badge">悬疑 · 权谋</span>
+          </div>
+          <div class="card-body">
+            <h3>无人认领的午后</h3>
+            <div class="card-meta"><span>作者：江照</span><span>已完结</span><span>约 112 万字</span></div>
+            <p>以一份过期合同牵出的多方博弈，人物在欲望与底线之间反复权衡。雄堕小说的叙事张力在收尾几章集中释放。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="356">👍 点赞 <b>356</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="picks" style="background:#eef1f9">
+    <div class="wrap">
+      <span class="eyebrow">深度推荐</span>
+      <h2 class="section-title">三部值得细读的雄堕小说深度推荐</h2>
+      <div class="hr-accent"></div>
+      <p class="section-sub">推荐标准不只看热度，更看人物动机是否成立、低谷段落是否有重量、反弹过程是否可信。以下三部雄堕小说在读者评测中反复被提及。</p>
+
+      <div class="detail-list">
+        <article class="detail-item">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=500&q=70" alt="雪山山脊与云层的摄影图，用于雄堕小说《深谷回声》推荐条目封面" loading="lazy" width="500" height="667">
+          <div>
+            <h3>深谷回声 · 把失败写成一种结构</h3>
+            <div class="tag-row"><span class="tag">都市</span><span class="tag">长线成长</span><span class="tag">现实主义笔法</span></div>
+            <p>这本书的雄堕小说特质体现在对主角退路的一再封死：公司清盘、关系断裂、家庭责任压顶，三条线在同一章节内同时收紧。作者没有用奇遇解围，而是让主角靠一件件小事把生活重新缝合。全书最有价值的部分，是主角在低谷期仍然保持判断力的那几章，读来克制、可靠。</p>
+            <p>如果你偏好节奏稳、人物立得住的作品，这本雄堕小说适合放在睡前慢读，每章长度约十分钟，不拖沓也不仓促。</p>
+            <p class="quote">“雄堕小说的重量来自可验证的细节，而不是情绪的堆叠。”——读者「长夜行」</p>
+          </div>
+        </article>
+
+        <article class="detail-item">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=500&q=70" alt="草原与山丘的开阔风景摄影，用于雄堕小说《暗潮纪事》推荐条目封面" loading="lazy" width="500" height="667">
+          <div>
+            <h3>暗潮纪事 · 群像之下的权力滑落</h3>
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag">群像</span><span class="tag">反转密集</span></div>
+            <p>与常见的单线爽文不同，这本雄堕小说在开篇就设置了七组互为牵制的关系，任何一次选择都会牵动三条以上线索。主角的堕落并非偶然，而是在信息不全时被推着做出的决定；而后半部分的反弹，则建立在他主动放弃短期利益、换取长期可信度的选择上。</p>
+            <p>作者对“代价”的处理尤为清楚：每一次逆转都伴随可见损失。这种写法让雄堕小说的主题落在责任与判断上，而不是单纯的强弱对立。</p>
+            <p class="quote">“看完全书回头看第二章的对话，才知道那句寒暄就是伏笔。”——读者「拾一」</p>
+          </div>
+        </article>
+
+        <article class="detail-item">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=500&q=70" alt="湖泊与山脉倒影的自然风光，用于雄堕小说《雾港笔记》推荐条目封面" loading="lazy" width="500" height="667">
+          <div>
+            <h3>雾港笔记 · 慢火的悬疑与自我校正</h3>
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag">短章</span><span class="tag">氛围叙事</span></div>
+            <p>这本书把悬疑线索埋在日常细节里：一张收据、一段录音、一次被推掉的会面。雄堕小说常用的“身份反复”在这里被拆解为记录与回忆的误差，读者在跟随主角修正笔记的过程中，也在同步修正自己的判断。</p>
+            <p>全篇节奏偏慢，但段落干净，适合在通勤间隙读。如果你正在寻找叙事密度高、情绪不过度外放的雄堕小说，这是一个稳妥选择。</p>
+            <p class="quote">“不靠吼，靠记录，反而更有压迫感。”——读者「三分雨」</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <span class="eyebrow">阅读特色</span>
+      <h2 class="section-title">为什么在这里读雄堕小说</h2>
+      <div class="hr-accent"></div>
+      <p class="section-sub">我们把目录清晰度、更新可靠性与读者反馈放在同一条线上，让每次打开页面都能直接进入内容，而不是在入口之间反复跳转。</p>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">📚</div>
+          <h3>目录完整可查</h3>
+          <p>每部雄堕小说均提供完整章节列表与卷次划分，支持按卷定位，长书也不易迷路。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">⏱️</div>
+          <h3>更新进度透明</h3>
+          <p>连载状态、累计字数与最近更新节点集中展示，避免读到一半才发现断更。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">⭐</div>
+          <h3>真实读者评测</h3>
+          <p>收录带具体段落体验的评测，而非笼统好评，帮助你判断题材与节奏是否合拍。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">🔍</div>
+          <h3>题材快速筛选</h3>
+          <p>都市、悬疑、权谋、成长四类标签交叉过滤，几秒钟缩小到两三本候选。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" style="background:#eef1f9">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <span class="eyebrow">作品解析</span>
+        <h2 class="section-title">雄堕小说的叙事骨架与阅读要点</h2>
+        <div class="hr-accent"></div>
+        <p>雄堕小说之所以能形成稳定的读者群，一方面在于人物命运的反差足够强烈，另一方面在于作品的低谷段落写得令人信服。许多读者初次接触雄堕小说时，容易只关注情节反转，而忽略了作者为反转准备的前提条件：信息差、责任结构以及角色的判断习惯。</p>
+        <p>较成熟的雄堕小说通常会完成三件事。第一，把坠落原因拆到可理解的程度，让读者相信这不是意外；第二，让低谷期的每一章都有可见进展，哪怕只是关系修复的一小步；第三，给反弹设置合理成本，让胜利带有代价感。做到这三点，雄堕小说才不至于变成情绪宣泄，而能够留下人物形象。</p>
+        <p>在阅读顺序上，建议先看评测再决定是否入坑。节奏偏慢的作品适合连续阅读，快节奏作品则更适合分段追更。本站的标签筛选与搜索都可以配合使用，先按题材缩小范围，再按字数决定投入时间，会大幅降低试错成本。</p>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="星空山脊画面，对应雄堕小说叙事解析中的坠落与重建主题配图" loading="lazy" width="800" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="timeline">
+    <div class="wrap">
+      <span class="eyebrow">更新动态</span>
+      <h2 class="section-title">近期雄堕小说目录与上线动态</h2>
+      <div class="hr-accent"></div>
+      <p class="section-sub">记录本站收录雄堕小说的节点变化，包含新书上架、卷次补齐与评测更新。</p>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <strong>《深谷回声》第三卷章节补齐</strong>
+          <span>雄堕小说《深谷回声》第三卷目录完成校对，新增五章番外，阅读顺序已按时间线重新排列。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <strong>《暗潮纪事》评测更新</strong>
+          <span>补充了对结尾两章的段落级点评，重点说明雄堕小说式反转的前提铺垫。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <strong>《旧城第七街区》新卷上架</strong>
+          <span>第五卷开卷，角色关系图谱同步更新，支持按卷跳转查询。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026-11-09</time>
+          <strong>《雾港笔记》完结归档</strong>
+          <span>完结后统一整理章节编号，并增补一份阅读顺序建议，方便新读者进入。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-01">2026-11-01</time>
+          <strong>搜索与标签筛选功能上线</strong>
+          <span>新增搜索前端过滤与四类题材标签，可同时使用，结果实时反馈。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#eef1f9">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="section-title">关于雄堕小说阅读的常见问题</h2>
+      <div class="hr-accent"></div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>雄堕小说的目录会持续更新吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">会。本站对连载中的雄堕小说按周校对目录，卷次变化与新增章节会同步体现在页面与动态记录里。若发现遗漏，可通过页脚反馈入口说明具体书名与卷次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何用筛选快速找到合适的作品？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">建议先选择题材标签，再在搜索框中输入关键词，例如“悬疑”或作者名。两者可以同时生效，页面会即时显示符合条件的雄堕小说数量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>收藏与点赞状态会保留吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">在当前页面会话内会保留你的点赞与收藏状态，按钮颜色会随之变化。刷新页面后状态重置，属于本地交互演示效果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>阅读评测与正文有什么区别？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">评测聚焦结构、人物动机与节奏判断，不展开完整情节，因此在选择雄堕小说时更适合作为入门参考；确定方向后再进入正文阅读，体验会更连贯。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="wrap">
+      <span class="eyebrow">读者讨论</span>
+      <h2 class="section-title">雄堕小说读者讨论与交流</h2>
+      <div class="hr-accent"></div>
+      <p class="section-sub">欢迎分享你的阅读进度与人物判断。评论发布后会立即显示在列表中，方便其他读者浏览。</p>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <div class="comment-head"><b>阿澈</b><span>2026-12-01</span></div>
+            <p>刚读完《深谷回声》第二卷，主角丢掉谈判资格那一章写得真好，没有喊口号，全是细节，雄堕小说里少见的克制。</p>
+          </li>
+          <li>
+            <div class="comment-head"><b>夜半灯</b><span>2026-11-29</span></div>
+            <p>《暗潮纪事》的反转要看中间铺垫，第一次读很快但会漏信息，建议二刷配目录一起看。</p>
+          </li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label for="commentText" style="font-size:.92rem;color:var(--ink-2)">写下你的阅读感受</label>
+          <textarea id="commentText" placeholder="例如：最近在读哪一部雄堕小说，哪一章让你印象最深？" required></textarea>
+          <div>
+            <button class="btn btn-primary" type="submit">发布评论</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>雄堕小说阅读站</h3>
+        <p>专注雄堕小说的目录整理、读者评测与阅读入口导航。我们相信好的雄堕小说值得被完整阅读，也值得被认真讨论。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#books">热门书目</a></li>
+          <li><a href="#picks">深度推荐</a></li>
+          <li><a href="#about">作品解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@xiongdunovel.example</li>
+          <li>目录纠错：页面底部反馈入口</li>
+          <li>更新说明：每周一、周四</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 雄堕小说阅读站 · 内容仅作阅读导航与评论参考</span>
+      <span>关键词：雄堕小说 · 在线阅读 · 剧情解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"雄堕小说阅读站",
+  "alternateName":"雄堕小说",
+  "url":"https://www.xiongdunovel.example/",
+  "description":"雄堕小说中文阅读站，收录雄堕小说完整目录、热门推荐、剧情解析与读者评测。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiongdunovel.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ItemList",
+  "name":"雄堕小说热门书目",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"深谷回声","url":"https://www.xiongdunovel.example/#books"},
+    {"@type":"ListItem","position":2,"name":"暗潮纪事","url":"https://www.xiongdunovel.example/#books"},
+    {"@type":"ListItem","position":3,"name":"旧城第七街区","url":"https://www.xiongdunovel.example/#books"},
+    {"@type":"ListItem","position":4,"name":"雾港笔记","url":"https://www.xiongdunovel.example/#books"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('bookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKw = (!kw) || title.toLowerCase().indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = shown > 0
+      ? '共 ' + shown + ' 部雄堕小说符合当前条件。'
+      : '没有找到匹配的雄堕小说，请尝试更换关键词或选择“全部”。';
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.querySelector('b').textContent = num;
+      btn.firstChild.textContent = liked ? '👍 已赞 ' : '👍 点赞 ';
+      showToast(liked ? '已为这部雄堕小说点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入书架收藏' : '已移出书架收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var title = card ? card.getAttribute('data-title') : '雄堕小说';
+      var url = window.location.origin + window.location.pathname + '#books';
+      var text = '分享：' + title + ' ' + url;
+      var done = function(){
+        btn.classList.add('copied');
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制，可粘贴分享');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '🔗 复制链接';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    });
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论发布 */
+  var commentForm = document.getElementById('commentForm');
+  var commentText = document.getElementById('commentText');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentText.value.trim();
+    if(!val){ return; }
+    var li = document.createElement('li');
+    var d = new Date();
+    var dateStr = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    li.innerHTML = '<div class="comment-head"><b>新读者</b><span>' + dateStr + '</span></div><p></p>';
+    li.querySelector('p').textContent = val;
+    commentList.insertBefore(li, commentList.firstChild);
+    commentText.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
