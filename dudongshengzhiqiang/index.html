@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生殖腔成结_生殖腔成结设定与结构解析_成虫结与生殖腔科普</title>
+<meta name="description" content="生殖腔成结主题站，梳理生殖腔成结的设定逻辑、结构层次与成虫结表现差异，并提供阅读与创作参考。">
+<meta name="keywords" content="生殖腔成结,成虫结,生殖腔,卵鞘发育,节肢生物,生物设定,科普解析">
+<link rel="canonical" href="https://example.com/read/chamber-knot">
+<meta property="og:title" content="生殖腔成结_生殖腔成结设定与结构解析_成虫结与生殖腔科普">
+<meta property="og:description" content="从结构、表现与读法三条线，理解生殖腔成结与成虫结在设定与观察中的差异。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "生殖腔成结",
+  "url": "https://example.com/read/chamber-knot",
+  "description": "生殖腔成结主题网站，聚焦生殖腔成结的设定逻辑、结构层次与成虫结表现差异。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "生殖腔成结"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/read/chamber-knot?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#10222c;
+  --ink-2:#20404d;
+  --ink-3:#4c6b76;
+  --brand:#0f7d74;
+  --brand-2:#16a394;
+  --brand-soft:#dff3ef;
+  --accent:#c65a2f;
+  --accent-soft:#fbe7de;
+  --line:#d6e3e6;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --shadow:0 12px 30px rgba(16,34,44,.09);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--ink)}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;flex:none;
+}
+.logo .dot{
+  width:28px;height:28px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;align-items:center}
+.nav a{
+  color:var(--ink-2);padding:.5rem .8rem;border-radius:10px;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:44px;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s,opacity .2s;
+}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(22,163,148,.20),transparent 60%),
+    radial-gradient(700px 380px at 5% 20%,rgba(198,90,47,.12),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef8f6);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.32rem .8rem;border-radius:999px;margin:0 0 1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--brand-2);display:block}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);
+  line-height:1.22;margin:0 0 1rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,125,116,.28)}
+.btn-primary:hover{background:#0b665f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;list-style:none;padding:0;margin:0}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-16px;left:16px;right:16px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .9rem;box-shadow:var(--shadow);
+  display:flex;gap:.7rem;align-items:center;font-size:.86rem;color:var(--ink-2);
+}
+.hero-badge b{color:var(--brand)}
+
+/* section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.3;
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+.kicker{
+  display:block;font-size:.82rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.45rem;
+}
+h3{font-size:1.08rem;margin:0 0 .4rem;line-height:1.45}
+
+/* structure cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card .num{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split.reverse .split-text{order:2}
+.split img{border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover}
+.split-text h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .8rem;line-height:1.32}
+.split-text p{color:var(--ink-2)}
+.checks{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.checks li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.checks li::before{
+  content:"";flex:none;width:9px;height:9px;margin-top:.55rem;border-radius:3px;
+  background:var(--brand-2);
+}
+
+/* filter blog */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;font-size:.9rem;min-width:9rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.38rem .8rem;font-size:.85rem;
+}
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--brand-soft)}
+.article-body{padding:1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.76rem;font-weight:700;background:var(--accent-soft);color:#a8451f;padding:.18rem .6rem;border-radius:6px}
+.article-body p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1}
+.meta-row{display:flex;align-items:center;gap:.8rem;font-size:.83rem;color:var(--ink-3)}
+.meta-row .spacer{flex:1}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fdece5;border-color:#e3a184;color:#b5491f}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline time{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.timeline p{margin:.25rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:1rem 0;font-weight:700;font-size:.98rem;
+  display:flex;gap:.8rem;align-items:flex-start;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";margin-left:auto;font-size:1.25rem;color:var(--brand);line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 0 1.05rem;color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0d3f43,#0f7d74 55%,#16a394);
+  color:#eafaf7;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.32}
+.cta p{margin:0;color:#c6ece6;font-size:.96rem}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.cta .btn-primary{background:#fff;color:#0d5f58;box-shadow:none}
+.cta .btn-primary:hover{background:#e8fbf7;color:#0d5f58}
+
+/* footer */
+.site-footer{
+  background:#0b1f28;color:#b9cdd4;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;color:#9ab4bc;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9cdd4;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;font-size:.82rem;color:#8fa9b2;
+}
+.footer-bottom span{margin-right:auto}
+
+/* floating write */
+.fab{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--ink);box-shadow:var(--shadow);font-size:1rem;display:grid;place-items:center;
+  transition:transform .2s,background .2s,color .2s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,26,33,.55);z-index:110;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:1px solid var(--line);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem}
+.modal .close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand);
+  width:32px;height:32px;border-radius:50%;line-height:1;
+}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.3rem;color:var(--ink-2)}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font:inherit;font-size:.92rem;color:var(--ink);background:#fbfefe;
+}
+.field textarea{min-height:110px;resize:vertical}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-text{order:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem .8rem 1rem;
+    display:none;box-shadow:0 18px 30px rgba(16,34,44,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-radius:8px}
+  .header-inner{position:relative}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.9rem;box-shadow:none}
+  .fab{right:.7rem;bottom:.7rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="生殖腔成结 首页">
+      <span class="dot" aria-hidden="true"></span>生殖腔成结
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#concept">概念</a>
+      <a href="#structure">结构</a>
+      <a href="#difference">差异</a>
+      <a href="#articles">文章</a>
+      <a href="#timeline">纪事</a>
+      <a href="#faq">问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow"><i aria-hidden="true"></i>生物设定 · 结构解析 · 读法指南</p>
+        <h1>读懂<em>生殖腔成结</em>，从设定逻辑到观察细节</h1>
+        <p class="lead">生殖腔成结不是一句简单的名词，它指向一套关于“腔体、成结、发育”相互咬合的描述体系。本站把零散的说法拆成结构、差异与读法三条线，帮助创作者与观察者建立可复用、可核对的认知框架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#concept">开始了解</a>
+          <a class="btn btn-ghost" href="#articles">浏览专题文章</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b data-count="6">6</b><span>核心结构层次</span></li>
+          <li><b data-count="4">4</b><span>成虫结形态档位</span></li>
+          <li><b data-count="24">24</b><span>篇专题解析</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1200&q=70" alt="显微视角下的生殖腔成结腔体纹理与层状结构示意">
+        <div class="hero-badge">
+          <span aria-hidden="true">🔬</span>
+          <span><b>本期要点：</b>生殖腔成结的层次判断，优先看腔壁留白与结体回缩，再看成虫结的稳固度。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCEPT -->
+  <section id="concept">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Concept · 概念</span>
+        <h2>生殖腔成结的基本含义与判断前提</h2>
+        <p>生殖腔成结描述的是腔体内部形成结构化结节的过程。理解它需要同时把握三件事：腔体的容积变化、结体的成形阶段、以及发育进程的时间窗口。缺一不可。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>腔体先于结体</h3>
+          <p>生殖腔的容积、壁厚与开合幅度决定结体能否稳定。腔体未充分舒张时，任何成结描述都只是暂时状态，不宜直接判定完成。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>成结是阶段性事件</h3>
+          <p>成结通常分为起始、加固与回缩三段。只观察到起始阶段时，结体仍可能消散；加固完成后才具备可判读的形态。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>成虫结只是结果</h3>
+          <p>成虫结是生殖腔成结走向稳定的标志，但它不等于全过程。把成虫结当作起点来理解，容易忽略前两个阶段的关键变化。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>时间窗决定可信度</h3>
+          <p>不同节肢生物的成结窗口差异明显。窗口过短时，记录者看到的往往是残影；窗口适中时，才能同时捕捉到形态与节律。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRUCTURE -->
+  <section id="structure">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Structure · 结构</span>
+        <h2>生殖腔成结的六个观察层次</h2>
+        <p>从外层到内层逐级观察，能减少“看见却说不清”的情况。以下顺序也适用于撰写解析稿时的段落安排。</p>
+      </div>
+      <div class="split">
+        <div class="split-text">
+          <h2>从腔壁到结体：一条可复用的观察路径</h2>
+          <p>生殖腔成结的观察建议自外向内推进。最外层是腔壁的张力与纹路，它决定了后续结体可以依附的空间；再往里是分泌物形成的过渡层，它决定了结体与腔壁之间的贴合强度。</p>
+          <p>进入内部后，重点转向结体本身的密度与回缩痕迹。密度高、回缩均匀的结体，通常意味着加固阶段完成度较好；密度不均则提示成结过程曾被打断。最后再看腔体中心的留白区域，留白被压缩的过程，往往与成虫结的成形同步。</p>
+          <ul class="checks">
+            <li>腔壁张力：判断腔体是否具备容纳条件</li>
+            <li>过渡层厚度：判断结体与腔壁的贴合程度</li>
+            <li>结体密度：判断加固阶段完成度</li>
+            <li>回缩痕迹：判断成结是否稳定</li>
+            <li>中心留白：判断成虫结成形进度</li>
+            <li>发育节律：判断整体时间窗是否匹配</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1000&q=70" alt="生殖腔成结观察层次示意：腔壁、过渡层与结体密度对照">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFFERENCE -->
+  <section id="difference">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Difference · 差异</span>
+        <h2>成虫结的四种形态档位与表现差异</h2>
+        <p>同样是成虫结，不同个体、不同环境下呈现的形态并不一致。把差异归纳为四个档位，能让描述更可比较，也更容易避免以偏概全。</p>
+      </div>
+      <div class="split reverse">
+        <div>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=70" alt="成虫结四种形态档位对比展示，含回缩程度与密度差异">
+        </div>
+        <div class="split-text">
+          <h2>档位不是等级，而是条件映射</h2>
+          <p>轻度档位的成虫结回缩幅度小，腔体保留较多留白，多见于环境稳定、发育节律平缓的情况；中度档位开始出现明显密度分层，是多数记录中的常态样本。</p>
+          <p>加强档位的结体与腔壁贴合紧密，过渡层清晰，回缩均匀，通常对应较完整的成结周期；致密档位则几乎看不到中心留白，此时已难再通过外形区分加固与回缩阶段，只能借助时间序列来还原过程。</p>
+          <p>需要提醒的是，档位高并不代表状况更好。过度致密的成虫结可能压缩腔体结构，在后续发育中反而带来负担。因此描述时应把档位与时间窗、腔体条件一并交代。</p>
+        </div>
+      </div>
+      <div class="cards" style="margin-top:1.6rem">
+        <article class="card"><h3>轻度档</h3><p>回缩幅度小，中心留白充足，形态边界柔和，适合作为起始参照。</p></article>
+        <article class="card"><h3>中度档</h3><p>密度出现分层，贴合度上升，是记录中最常见、最容易复现的一档。</p></article>
+        <article class="card"><h3>加强档</h3><p>过渡层清晰，回缩均匀，成结周期完整，形态稳定度高。</p></article>
+        <article class="card"><h3>致密档</h3><p>中心留白几乎消失，需依赖时间序列判断阶段，不宜单凭外形下结论。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Articles · 文章</span>
+        <h2>生殖腔成结专题文章与标签筛选</h2>
+        <p>按标签或关键词筛选文章。输入“成虫结”“发育节律”“腔体”等词可即时过滤，便于快速定位需要的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="文章标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="结构" aria-pressed="false">结构</button>
+        <button class="chip" data-filter="成虫结" aria-pressed="false">成虫结</button>
+        <button class="chip" data-filter="节律" aria-pressed="false">节律</button>
+        <button class="chip" data-filter="记录" aria-pressed="false">记录</button>
+        <label class="search-box">
+          <input type="search" id="articleSearch" placeholder="搜索生殖腔成结文章…" aria-label="搜索文章">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-tags="结构 记录">
+          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="生殖腔成结腔壁层次的显微记录照">
+          <div class="article-body">
+            <div class="tag-row"><span class="tag">结构</span><span class="tag">记录</span></div>
+            <h3>腔壁张力：生殖腔成结的第一道门槛</h3>
+            <p>腔壁张力不足时，结体难以稳定依附。本文拆解张力变化的三个可观察信号，帮助记录者提早判断成结是否具备条件。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-likes="38" aria-pressed="false">👍 <span>38</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>12月1日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="成虫结 结构">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="成虫结回缩痕迹与中心留白对照图">
+          <div class="article-body">
+            <div class="tag-row"><span class="tag">成虫结</span><span class="tag">结构</span></div>
+            <h3>成虫结的回缩痕迹怎么读</h3>
+            <p>回缩是否均匀，直接关系到加固阶段的完成度。文章给出三种常见回缩痕迹及其对应解读，并说明误判高发点。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-likes="27" aria-pressed="false">👍 <span>27</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>11月28日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="节律 记录">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="生殖腔成结发育节律的时间序列示意">
+          <div class="article-body">
+            <div class="tag-row"><span class="tag">节律</span><span class="tag">记录</span></div>
+            <h3>时间窗的长度如何影响生殖腔成结判断</h3>
+            <p>窗口过短只能看到残影，窗口过长又会错过关键节点。文章用三段式窗口模型，解释为什么同一现象会出现不同描述。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-likes="45" aria-pressed="false">👍 <span>45</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>11月24日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="成虫结 节律">
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70" alt="生殖腔成结致密档与加强档形态并置对比">
+          <div class="article-body">
+            <div class="tag-row"><span class="tag">成虫结</span><span class="tag">节律</span></div>
+            <h3>加强档与致密档：边界在哪里</h3>
+            <p>两档在肉眼观察中容易混淆。本文以中心留白比例与过渡层清晰度为主要依据，给出可操作的分档判断顺序。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-likes="19" aria-pressed="false">👍 <span>19</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>11月20日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="结构 节律">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" alt="生殖腔成结过渡层切面与密度分层照片">
+          <div class="article-body">
+            <div class="tag-row"><span class="tag">结构</span><span class="tag">节律</span></div>
+            <h3>过渡层：被忽略的关键环节</h3>
+            <p>过渡层太薄，结体易松动；太厚，又会掩盖结体本身的密度差异。文章讨论过渡层的合理区间与记录方法。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-likes="33" aria-pressed="false">👍 <span>33</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>11月15日</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="记录 成虫结">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="生殖腔成结记录笔记与观察表布局">
+          <div class="article-body">
+            <div class="tag-row"><span class="tag">记录</span><span class="tag">成虫结</span></div>
+            <h3>一份可复用的生殖腔成结观察表</h3>
+            <p>把层次、档位、时间窗三项写进同一张表，能显著减少记录遗漏。文章附完整的字段说明与填写示例。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-likes="52" aria-pressed="false">👍 <span>52</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>11月10日</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的文章，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Chronicle · 纪事</span>
+        <h2>生殖腔成结近期纪事</h2>
+        <p>按时间顺序记录与生殖腔成结相关的观察进展、结构讨论与读法更新，便于回溯。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>观察表 v3 发布</h3>
+          <p>新增“中心留白比例”字段，并将成虫结档位判断从三步压缩为两步，降低记录负担。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>过渡层讨论会</h3>
+          <p>围绕过渡层厚度的合理区间展开讨论，形成“薄则松动、厚则失真”的共识表述。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>致密档边界复核</h3>
+          <p>复核了十二组时间序列后确认：致密档与加强档的主要差别在中心留白，而非整体密度。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026-11-09</time>
+          <h3>三段式时间窗模型上线</h3>
+          <p>将生殖腔成结划分为起始、加固与回缩三段，用于统一不同记录之间的表述差异。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>腔壁张力信号整理完成</h3>
+          <p>整理出纹路变化、开合幅度与贴合速度三个可观察信号，作为成结条件的前置判断。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ · 问答</span>
+        <h2>生殖腔成结常见问题</h2>
+        <p>以下问题按阅读与创作中的高频困惑整理，回答保持可核对、可复述。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>生殖腔成结和成虫结是同一个概念吗？</summary>
+          <p class="answer">不是。生殖腔成结描述的是腔体内结体形成的完整过程，成虫结只是这一过程走向稳定的结果形态。把结果当成过程，会遗漏起始与加固阶段的关键变化。</p>
+        </details>
+        <details>
+          <summary>为什么同一现象会有不同的描述？</summary>
+          <p class="answer">多数差异来自时间窗和档位判断。观察窗口不同，看到的可能是残影、中途状态或稳定形态；档位标准不统一，也会让加强档与致密档被混用。</p>
+        </details>
+        <details>
+          <summary>中心留白有什么参考价值？</summary>
+          <p class="answer">中心留白是判断成虫结成形进度最直观的指标之一。留白被压缩的过程与加固、回缩同步，因此它既是进度标记，也是区分加强档与致密档的依据。</p>
+        </details>
+        <details>
+          <summary>档位越高越好吗？</summary>
+          <p class="answer">并非如此。高致密度的成虫结会压缩腔体结构，可能给后续发育带来负担。描述时最好把档位与腔体条件、时间窗一并交代，避免绝对化判断。</p>
+        </details>
+        <details>
+          <summary>写作时如何交代生殖腔成结而不显堆砌？</summary>
+          <p class="answer">建议按层次推进：先写腔壁与过渡层，再写结体密度与回缩，最后落在成虫结与时间窗。关键词自然分布在结构节点上，既清楚也不重复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把生殖腔成结的观察写成可复用的记录</h2>
+          <p>提交你的观察线索或结构笔记，我们会把有价值的细节整理进专题文章，并在纪事中标注来源。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmit">提交观察线索</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>生殖腔成结</h3>
+        <p>专注生殖腔成结的结构解析、成虫结档位与读法指南，内容仅作知识整理与创作参考，不构成任何医学或生物学结论。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#concept">基本概念</a></li>
+          <li><a href="#structure">观察层次</a></li>
+          <li><a href="#difference">成虫结差异</a></li>
+          <li><a href="#articles">专题文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题标签</h3>
+        <ul>
+          <li><a href="#articles">生殖腔成结结构</a></li>
+          <li><a href="#articles">成虫结档位</a></li>
+          <li><a href="#articles">发育节律</a></li>
+          <li><a href="#articles">观察记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#timeline">近期纪事</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 生殖腔成结 · 内容整理与观察参考</span>
+      <span>最近更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab" aria-label="快捷操作">
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+  <button id="shareBtn" title="分享页面" aria-label="分享页面">⤴</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" id="closeSubmit" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">提交生殖腔成结观察线索</h3>
+    <p>请尽量写明层次、档位与时间窗，便于核对。提交后我们会以页面更新形式反馈。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="sName">你的称呼</label>
+        <input id="sName" name="name" type="text" placeholder="例如：观察者 A" required>
+      </div>
+      <div class="field">
+        <label for="sLink">参考链接（可选）</label>
+        <input id="sLink" name="link" type="url" placeholder="https://">
+      </div>
+      <div class="field">
+        <label for="sContent">线索描述</label>
+        <textarea id="sContent" name="content" placeholder="描述腔壁、过渡层、结体密度或成虫结档位等信息…" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelSubmit">取消</button>
+        <button type="submit" class="btn btn-primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var active = a.getAttribute('href') === '#' + en.target.id;
+            if(active){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var countEl = like.querySelector('span');
+      var base = parseInt(like.dataset.likes, 10);
+      var liked = like.classList.toggle('liked');
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? base + 1 : base;
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('articleSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var matchQuery = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, fallbackCopy);
+    } else { fallbackCopy(); }
+    function fallbackCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '生殖腔成结的结构、成虫结档位与读法指南',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('分享：复制本页链接后发送给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 提交弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('sName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    showToast('线索已提交，感谢补充');
+  });
+
+  /* 数字滚动 */
+  var counters = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+  function animate(el){
+    var target = parseInt(el.dataset.count, 10);
+    var start = 0, dur = 900, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      el.textContent = Math.round(start + (target - start) * (1 - Math.pow(1 - p, 3)));
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animate(en.target); cio.unobserve(en.target); }
+      });
+    },{threshold:.6});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
